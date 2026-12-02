@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>arXiv Watch</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header>
+      <div class="brand">
+        <span class="mark">arXiv</span>
+        <span class="title">Watch</span>
+      </div>
+      <button id="check-now" title="Checar agora">↻</button>
+    </header>
+
+    <div id="empty" class="empty" hidden>
+      <p>Nenhum paper novo ainda.</p>
+      <p class="hint">Configure suas palavras-chave para começar.</p>
+    </div>
+
+    <div id="no-keywords" class="empty" hidden>
+      <p>Você ainda não definiu palavras-chave.</p>
+      <button id="open-options" class="link-btn">Configurar agora</button>
+    </div>
+
+    <ul id="list" class="list"></ul>
+
+    <footer>
+      <span id="last-check" class="last-check"></span>
+      <button id="open-options-2" class="link-btn">Configurações</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>arXiv Watch — Configurações</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <span class="mark">arXiv</span>
+    </div>
+    <h1>Watch — configurações</h1>
+    <p class="sub">Defina o que você quer acompanhar. A checagem roda em segundo plano, sem precisar manter a página aberta.</p>
+
+    <label class="first">Palavras-chave</label>
+    <div class="row">
+      <input type="text" id="keyword-input" placeholder='ex.: "diffusion models", protein folding' />
+      <button class="add-btn" id="add-keyword">Adicionar</button>
+    </div>
+    <div class="chips" id="keyword-chips"></div>
+    <p class="hint">Expressões com mais de uma palavra são tratadas como frase exata (ex.: "large language models").</p>
+
+    <label>Combinar palavras-chave como</label>
+    <div class="match-mode">
+      <label><input type="radio" name="matchMode" value="any" /> Qualquer uma (OR)</label>
+      <label><input type="radio" name="matchMode" value="all" /> Todas (AND)</label>
+    </div>
+
+    <label>Categorias arXiv (opcional)</label>
+    <div class="row">
+      <input type="text" id="category-input" placeholder="ex.: cs.CL, cs.LG, q-bio.BM" />
+      <button class="add-btn" id="add-category">Adicionar</button>
+    </div>
+    <div class="chips" id="category-chips"></div>
+    <p class="hint">Veja a lista de códigos em <span style="text-decoration:underline">arxiv.org/category_taxonomy</span>.</p>
+
+    <div class="row-2">
+      <div>
+        <label>Frequência de checagem</label>
+        <select id="interval">
+          <option value="15">A cada 15 minutos</option>
+          <option value="30">A cada 30 minutos</option>
+          <option value="60">A cada 1 hora</option>
+          <option value="180">A cada 3 horas</option>
+          <option value="360">A cada 6 horas</option>
+          <option value="720">A cada 12 horas</option>
+          <option value="1440">A cada 24 horas</option>
+        </select>
+      </div>
+      <div>
+        <label>Resultados por checagem</label>
+        <select id="maxResults">
+          <option value="10">10</option>
+          <option value="25">25</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="footer">
+      <button class="save-btn" id="save">Salvar configurações</button>
+      <span class="status" id="status"></span>
+    </div>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
